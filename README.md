@@ -4,7 +4,7 @@
 
 ![The Pōwehi front panel](https://rossoracer.github.io/powehi/panel.png)
 
-Two oscillators with hard and soft sync and FM, two multimode filters (low-pass, band-pass, high-pass and notch), five envelope outputs, two LFOs, a stereo chorus and a 16-step sequencer, all laid out one knob per job on a single panel. It comes with 34 factory presets, and you can save your own.
+Two oscillators with hard and soft sync and FM, two multimode filters (low-pass, band-pass, high-pass and notch), five envelope outputs, two LFOs, a stereo chorus and a 16-step sequencer, all laid out one knob per job on a single panel. It comes with 48 factory presets, and you can save your own.
 
 ## Download
 
