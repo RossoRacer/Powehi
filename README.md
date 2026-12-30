@@ -64,6 +64,10 @@ xattr -cr /Applications/Powehi.app
 
 *Pōwehi* is a Hawaiian name, given in 2019 to the black hole at the centre of the galaxy Messier 87, the first black hole to be photographed. It is usually translated as "the adorned fountain of unending creation". It was coined by Larry Kimura, professor of Hawaiian language at the University of Hawaiʻi at Hilo, and comes from the *Kumulipo*, the Hawaiian chant of creation. This instrument borrows the name out of admiration and makes no claim to the word, its meaning or its culture. With thanks to Professor Kimura and to the Hawaiian-language community who keep the language alive.
 
+## Licence
+
+Pōwehi is free to use, including in music you release or sell. You may not sell it or re-host it. Please link to [the download page](https://rossoracer.github.io/powehi/) instead. The full terms are in [LICENSE.txt](LICENSE.txt). Built with [JUCE](https://juce.com), used under a JUCE licence.
+
 ## Notes
 
 Pōwehi is an original instrument. It is not affiliated with, or endorsed by, any maker of hardware synthesizers. All other names belong to their owners.
